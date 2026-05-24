@@ -1,0 +1,17 @@
+{
+  "description": "Enterprise BA Toolkit - nhắc governance (truy vết, PII/tuân thủ, tiêu chí kiểm thử được) khi viết artifact yêu cầu. Gated theo đường dẫn artifact BA, không gọi mạng, không đọc dữ liệu ngoài phạm vi.",
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Write|Edit|MultiEdit",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"${CLAUDE_PLUGIN_ROOT}/hooks/ba_governance_hook.py\"",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}

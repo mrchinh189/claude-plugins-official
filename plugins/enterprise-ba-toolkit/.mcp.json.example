@@ -1,0 +1,19 @@
+{
+  "_comment": "MAU CAU HINH MCP (Model Context Protocol). Day la TEMPLATE - doi ten thanh .mcp.json va dien thong tin that de kich hoat. KHONG commit token/secret. Xem docs/01-kien-truc-plugin-claude-code.md muc MCP.",
+
+  "_vi_du_1_http_remote": {
+    "type": "http",
+    "url": "https://mcp.cong-cu-quan-ly-yeu-cau-cua-ban.example/api"
+  },
+
+  "_vi_du_2_stdio_local": {
+    "type": "stdio",
+    "command": "npx",
+    "args": ["-y", "@your-org/requirements-mcp-server"],
+    "env": {
+      "API_TOKEN": "${REQUIREMENTS_API_TOKEN}"
+    }
+  },
+
+  "_goi_y": "De ket noi cong cu thuc te (Jira/Confluence/Linear/Asana...), tham khao cac plugin co san trong repo nay: external_plugins/linear, external_plugins/asana, external_plugins/github. Truyen bi mat qua bien moi truong, KHONG hard-code."
+}

@@ -59,6 +59,10 @@ claude --plugin-dir /đường-dẫn/tới/plugins/enterprise-ba-toolkit
 8. /enterprise-ba-toolkit:traceability       → RTM + đóng gap
 ```
 
+## Ví dụ mẫu hoàn chỉnh (worked example)
+
+Thư mục [`examples/phe-duyet-mua-hang/`](./examples/phe-duyet-mua-hang/) chứa một bộ artifact BA **hoàn chỉnh, truy vết chéo nhất quán** cho kịch bản số hóa quy trình phê duyệt mua hàng ERP — sinh ra đúng theo dòng chảy của plugin (stakeholder → BRD → process → user story → data dictionary → RTM). Dùng làm khuôn để sao chép và tùy biến cho dự án của bạn.
+
 ## Quy ước thư mục artifact
 
 Plugin mặc định ghi vào (có thể đổi khi dùng):

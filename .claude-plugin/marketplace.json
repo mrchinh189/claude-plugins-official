@@ -996,6 +996,16 @@
       "homepage": "https://duendesoftware.com"
     },
     {
+      "name": "enterprise-ba-toolkit",
+      "description": "Bộ công cụ cho Business Analyst doanh nghiệp (IT BA + Agentic AI BA): soạn BRD/SRS, sinh user story theo INVEST + Gherkin, dựng Requirements Traceability Matrix, vẽ process map as-is/to-be, phân tích stakeholder (RACI + power/interest), kèm agents phân tích yêu cầu/quy trình/dữ liệu và hook governance nhắc tuân thủ - truy vết khi viết artifact yêu cầu.",
+      "author": {
+        "name": "Enterprise BA Toolkit"
+      },
+      "category": "productivity",
+      "source": "./plugins/enterprise-ba-toolkit",
+      "homepage": "https://github.com/mrchinh189/claude-plugins-official/tree/main/plugins/enterprise-ba-toolkit"
+    },
+    {
       "name": "exa",
       "description": "Exa AI web search, deep research, and content extraction. Provides MCP tools and research skills for comprehensive web search, people discovery, company research, academic papers, and more.",
       "author": {
